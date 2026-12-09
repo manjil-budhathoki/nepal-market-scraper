@@ -1,10 +1,25 @@
 [
   {
     "closing_date": null,
-    "company_name": "Appolo Hydropower Limited",
-    "fetched_at": "2026-12-09T00:30:50.305464+00:00",
+    "company_name": "Aashutosh Energy Limited",
+    "fetched_at": "2026-12-09T14:10:56.119983+00:00",
     "ipo_type": null,
-    "max_units": 94000,
+    "max_units": 20000,
+    "min_units": 10,
+    "opening_date": null,
+    "price": null,
+    "remarks": null,
+    "source_url": "https://nepalipaisa.com/api/GetIpos",
+    "status": "closed",
+    "symbol": "AEL",
+    "units": 60000
+  },
+  {
+    "closing_date": null,
+    "company_name": "Appolo Hydropower Limited",
+    "fetched_at": "2026-12-09T14:10:56.120394+00:00",
+    "ipo_type": null,
+    "max_units": 40000,
     "min_units": 10,
     "opening_date": null,
     "price": null,
@@ -12,12 +27,12 @@
     "source_url": "https://nepalipaisa.com/api/GetIpos",
     "status": "closed",
     "symbol": "APHL",
-    "units": 94000
+    "units": 470000
   },
   {
     "closing_date": null,
     "company_name": "Beni Hydropower Project Limited",
-    "fetched_at": "2026-12-09T00:30:50.305417+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120338+00:00",
     "ipo_type": null,
     "max_units": 10000,
     "min_units": 10,
@@ -62,7 +77,7 @@
   {
     "closing_date": null,
     "company_name": "Citizens Super 50",
-    "fetched_at": "2026-12-09T00:30:50.305218+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120037+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -77,7 +92,7 @@
   {
     "closing_date": null,
     "company_name": "Everest Colour Ltd",
-    "fetched_at": "2026-12-09T00:30:50.305341+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120240+00:00",
     "ipo_type": null,
     "max_units": 7000,
     "min_units": 10,
@@ -92,7 +107,7 @@
   {
     "closing_date": null,
     "company_name": "Garima Subarna Yojana",
-    "fetched_at": "2026-12-09T00:30:50.305422+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120345+00:00",
     "ipo_type": null,
     "max_units": 5000000,
     "min_units": 100,
@@ -122,7 +137,7 @@
   {
     "closing_date": null,
     "company_name": "Him Parbat Hydropower Limited",
-    "fetched_at": "2026-12-09T00:30:50.305232+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120065+00:00",
     "ipo_type": null,
     "max_units": 10000,
     "min_units": 10,
@@ -137,7 +152,7 @@
   {
     "closing_date": null,
     "company_name": "Kalanga Hydro Limited",
-    "fetched_at": "2026-12-09T00:30:50.305367+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120274+00:00",
     "ipo_type": null,
     "max_units": 20000,
     "min_units": 10,
@@ -152,7 +167,7 @@
   {
     "closing_date": null,
     "company_name": "Kalinchwok Hydropower Limited",
-    "fetched_at": "2026-12-09T00:30:50.305447+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120380+00:00",
     "ipo_type": null,
     "max_units": 4000,
     "min_units": 10,
@@ -167,7 +182,7 @@
   {
     "closing_date": null,
     "company_name": "Kantipur Pharmaceuticals Lab Limited",
-    "fetched_at": "2026-12-09T00:30:50.305204+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120013+00:00",
     "ipo_type": null,
     "max_units": 7000,
     "min_units": 10,
@@ -182,7 +197,7 @@
   {
     "closing_date": null,
     "company_name": "LS Horizon 12",
-    "fetched_at": "2026-12-09T00:30:50.305288+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120159+00:00",
     "ipo_type": null,
     "max_units": 12000000,
     "min_units": 100,
@@ -197,7 +212,7 @@
   {
     "closing_date": null,
     "company_name": "Mount Everest Power Development Limited",
-    "fetched_at": "2026-12-09T00:30:50.305331+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120223+00:00",
     "ipo_type": null,
     "max_units": 10000,
     "min_units": 10,
@@ -212,7 +227,7 @@
   {
     "closing_date": null,
     "company_name": "Muktinath Mutual Fund 2",
-    "fetched_at": "2026-12-09T00:30:50.305249+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120088+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -227,7 +242,7 @@
   {
     "closing_date": null,
     "company_name": "Nabil Growth Fund",
-    "fetched_at": "2026-12-09T00:30:50.305211+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120024+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -242,7 +257,7 @@
   {
     "closing_date": null,
     "company_name": "NIC ASIA Equity Opportunity Fund",
-    "fetched_at": "2026-12-09T00:30:50.305240+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120078+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -287,7 +302,7 @@
   {
     "closing_date": null,
     "company_name": "Palpa Cement Industries Limited",
-    "fetched_at": "2026-12-09T00:30:50.305454+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120387+00:00",
     "ipo_type": null,
     "max_units": 100000,
     "min_units": 10,
@@ -317,7 +332,7 @@
   {
     "closing_date": null,
     "company_name": "Reliable Samriddhi Yojana 2",
-    "fetched_at": "2026-12-09T00:30:50.305295+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120169+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -332,7 +347,7 @@
   {
     "closing_date": null,
     "company_name": "Sanima Equity Fund 2",
-    "fetched_at": "2026-12-09T00:30:50.305305+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120187+00:00",
     "ipo_type": null,
     "max_units": null,
     "min_units": null,
@@ -347,7 +362,7 @@
   {
     "closing_date": null,
     "company_name": "Sarvottam Paints Indutries Limited",
-    "fetched_at": "2026-12-09T00:30:50.305321+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120209+00:00",
     "ipo_type": null,
     "max_units": 5000,
     "min_units": 10,
@@ -362,7 +377,7 @@
   {
     "closing_date": null,
     "company_name": "Siddhartha Equity Fund 2",
-    "fetched_at": "2026-12-09T00:30:50.305315+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120201+00:00",
     "ipo_type": null,
     "max_units": 10000000,
     "min_units": 100,
@@ -377,7 +392,7 @@
   {
     "closing_date": null,
     "company_name": "Sanigad Hydro Limited",
-    "fetched_at": "2026-12-09T00:30:50.305401+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120318+00:00",
     "ipo_type": null,
     "max_units": 20000,
     "min_units": 10,
@@ -392,7 +407,7 @@
   {
     "closing_date": null,
     "company_name": "Shikhar Power Development Limited",
-    "fetched_at": "2026-12-09T00:30:50.305437+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120365+00:00",
     "ipo_type": null,
     "max_units": 10000,
     "min_units": 10,
@@ -437,7 +452,7 @@
   {
     "closing_date": null,
     "company_name": "Snow River Limited",
-    "fetched_at": "2026-12-09T00:30:50.305384+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120295+00:00",
     "ipo_type": null,
     "max_units": 10000,
     "min_units": 10,
@@ -467,7 +482,7 @@
   {
     "closing_date": null,
     "company_name": "Sopan Pharmaceuticals Limited",
-    "fetched_at": "2026-12-09T00:30:50.305377+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120288+00:00",
     "ipo_type": null,
     "max_units": 11000,
     "min_units": 10,
@@ -482,7 +497,7 @@
   {
     "closing_date": null,
     "company_name": "Taksar Pikhuwa Khola Hydropower Limited",
-    "fetched_at": "2026-12-09T00:30:50.305432+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120358+00:00",
     "ipo_type": null,
     "max_units": 50000,
     "min_units": 10,
@@ -497,7 +512,7 @@
   {
     "closing_date": null,
     "company_name": "Yambaling Hydropower Limited",
-    "fetched_at": "2026-12-09T00:30:50.305408+00:00",
+    "fetched_at": "2026-12-09T14:10:56.120325+00:00",
     "ipo_type": null,
     "max_units": 21000,
     "min_units": 10,
